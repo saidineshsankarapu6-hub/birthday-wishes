@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday, Friend! 🎂</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="#" class="logo">🎉 Birthday Wishes</a>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#wishes">Wishes</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1 class="gradient-text">Happy Birthday, <span class="highlight">Alex!</span></h1>
+      <p class="subtitle">Wishing you a day filled with love, laughter, and unforgettable moments.</p>
+      <div class="cta-group">
+        <a href="#wishes" class="btn btn-primary">Read Wishes</a>
+        <a href="#gallery" class="btn btn-secondary">View Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="wishes" class="section">
+    <div class="container">
+      <h2 class="section-title gradient-text">Warm Wishes</h2>
+      <div class="cards">
+        <div class="card fade-in">
+          <h3>From Your Best Friend</h3>
+          <p>May every moment of your birthday be as wonderful as you are. Cheers to another amazing year!</p>
+        </div>
+        <div class="card fade-in">
+          <h3>From the Team</h3>
+          <p>Happy Birthday! Your creativity and spirit inspire us every day. Have a fantastic celebration!</p>
+        </div>
+        <div class="card fade-in">
+          <h3>From Family</h3>
+          <p>We love you more than words can say. May your day be filled with joy, love, and sweet surprises.</p>
+        </div>
+        <div class="card fade-in">
+          <h3>From All of Us</h3>
+          <p>Another year older, another year wiser. Keep shining and enjoy every second of your special day!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title gradient-text">Birthday Moments</h2>
+      <div class="gallery">
+        <img src="https://picsum.photos/seed/bday1/800/600" alt="Birthday photo 1" class="fade-in">
+        <img src="https://picsum.photos/seed/bday2/800/600" alt="Birthday photo 2" class="fade-in">
+        <img src="https://picsum.photos/seed/bday3/800/600" alt="Birthday photo 3" class="fade-in">
+        <img src="https://picsum.photos/seed/bday4/800/600" alt="Birthday photo 4" class="fade-in">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title gradient-text">About Alex</h2>
+      <p class="about-text fade-in">
+        Alex is a passionate explorer, a brilliant coder, and a wonderful friend who lights up every room.
+        From spontaneous road trips to late‑night brainstorming sessions, Alex brings joy and curiosity
+        wherever they go. Today we celebrate not just a birthday, but the amazing person Alex is.
+      </p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Birthday Wishes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
